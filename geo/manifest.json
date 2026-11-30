@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-23T03:12:22.087585+00:00",
+  "checked_at": "2026-11-30T03:45:05.204516+00:00",
   "families": {
     "GEOGUIDES": {
       "catalogue_url": "https://www.cedd.gov.hk/eng/publications/geo/geoguides/index.html",
@@ -2436,7 +2436,7 @@
       "catalogue_rows": [
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-          "text": "- Master List of Current GEO Technical Guidance Notes (58KB) 7/2026"
+          "text": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
@@ -2524,7 +2524,7 @@
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-          "text": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (2,788KB) 12/2004"
+          "text": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (1,065KB) 11/2026"
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
@@ -2670,20 +2670,20 @@
       "documents": [
         {
           "family": "TGN",
-          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_260703.pdf",
-          "source_pdf": "documents/GEO/TGN/TGN-d75284ec-MASTLIST_260703.pdf",
-          "text_file": "indexed_text/GEO/TGN/TGN-d75284ec-MASTLIST_260703.txt",
+          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261124.pdf",
+          "source_pdf": "documents/GEO/TGN/TGN-be3daa13-MASTLIST_261124.pdf",
+          "text_file": "indexed_text/GEO/TGN/TGN-be3daa13-MASTLIST_261124.txt",
           "references": [
             {
               "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
               "label": "Master List of Current GEO Technical Guidance Notes",
-              "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 7/2026"
+              "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
             }
           ],
           "pages": 6,
           "empty_pages": [],
-          "sha256": "30e882a285f0d42982fec9f6678188a6493bfe467e4b48c04ea036d1a877cde2",
-          "bytes": 58496
+          "sha256": "fc5dcfe257241ae2e8a2d636658bdc982ea9293516a25e3662c727e8a3e5af0f",
+          "bytes": 58818
         },
         {
           "family": "TGN",
@@ -2874,20 +2874,20 @@
         },
         {
           "family": "TGN",
-          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN22.pdf",
-          "source_pdf": "documents/GEO/TGN/TGN-6ad81086-TGN22.pdf",
-          "text_file": "indexed_text/GEO/TGN/TGN-6ad81086-TGN22.txt",
+          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN 22_1A.pdf",
+          "source_pdf": "documents/GEO/TGN/TGN-f449a58f-TGN-22_1A.pdf",
+          "text_file": "indexed_text/GEO/TGN/TGN-f449a58f-TGN-22_1A.txt",
           "references": [
             {
               "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
               "label": "Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies",
-              "context": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (2,788KB) 12/2004"
+              "context": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (1,065KB) 11/2026"
             }
           ],
           "pages": 8,
           "empty_pages": [],
-          "sha256": "852994d1e4da516e31c673e6f188d76c67c4b72d7e6b287b3963f4f14c4bca1e",
-          "bytes": 2515263
+          "sha256": "d05b5cbbc4d952bbe0fa3224d4ae15d6740f0499ae4462b43e825724af7993c7",
+          "bytes": 1090264
         },
         {
           "family": "TGN",
@@ -5503,20 +5503,20 @@
     },
     {
       "family": "TGN",
-      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_260703.pdf",
-      "source_pdf": "documents/GEO/TGN/TGN-d75284ec-MASTLIST_260703.pdf",
-      "text_file": "indexed_text/GEO/TGN/TGN-d75284ec-MASTLIST_260703.txt",
+      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261124.pdf",
+      "source_pdf": "documents/GEO/TGN/TGN-be3daa13-MASTLIST_261124.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-be3daa13-MASTLIST_261124.txt",
       "references": [
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
           "label": "Master List of Current GEO Technical Guidance Notes",
-          "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 7/2026"
+          "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
         }
       ],
       "pages": 6,
       "empty_pages": [],
-      "sha256": "30e882a285f0d42982fec9f6678188a6493bfe467e4b48c04ea036d1a877cde2",
-      "bytes": 58496
+      "sha256": "fc5dcfe257241ae2e8a2d636658bdc982ea9293516a25e3662c727e8a3e5af0f",
+      "bytes": 58818
     },
     {
       "family": "TGN",
@@ -5707,20 +5707,20 @@
     },
     {
       "family": "TGN",
-      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN22.pdf",
-      "source_pdf": "documents/GEO/TGN/TGN-6ad81086-TGN22.pdf",
-      "text_file": "indexed_text/GEO/TGN/TGN-6ad81086-TGN22.txt",
+      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN 22_1A.pdf",
+      "source_pdf": "documents/GEO/TGN/TGN-f449a58f-TGN-22_1A.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-f449a58f-TGN-22_1A.txt",
       "references": [
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
           "label": "Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies",
-          "context": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (2,788KB) 12/2004"
+          "context": "22 Guidelines on Geomorphological Mapping for Natural Terrain Hazard Studies (1,065KB) 11/2026"
         }
       ],
       "pages": 8,
       "empty_pages": [],
-      "sha256": "852994d1e4da516e31c673e6f188d76c67c4b72d7e6b287b3963f4f14c4bca1e",
-      "bytes": 2515263
+      "sha256": "d05b5cbbc4d952bbe0fa3224d4ae15d6740f0499ae4462b43e825724af7993c7",
+      "bytes": 1090264
     },
     {
       "family": "TGN",
