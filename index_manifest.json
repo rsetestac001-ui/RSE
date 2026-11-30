@@ -1,6 +1,6 @@
 {
-  "total_pdfs": 365,
-  "indexed": 365,
+  "total_pdfs": 367,
+  "indexed": 367,
   "failed": 0,
   "needs_review": 38,
   "documents": [
@@ -2832,6 +2832,17 @@
       "characters": 24127
     },
     {
+      "source": "GEO/TGN/TGN-be3daa13-MASTLIST_261124.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-be3daa13-MASTLIST_261124.txt",
+      "sha256": "fc5dcfe257241ae2e8a2d636658bdc982ea9293516a25e3662c727e8a3e5af0f",
+      "status": "ok",
+      "pages": 6,
+      "extraction_mode": "native text; hash-bound OCR cache for scanned pages",
+      "ocr_pages": [],
+      "empty_pages": [],
+      "characters": 20945
+    },
+    {
       "source": "GEO/TGN/TGN-d75284ec-MASTLIST_260703.pdf",
       "text_file": "indexed_text/GEO/TGN/TGN-d75284ec-MASTLIST_260703.txt",
       "sha256": "30e882a285f0d42982fec9f6678188a6493bfe467e4b48c04ea036d1a877cde2",
@@ -2929,6 +2940,17 @@
       "ocr_pages": [],
       "empty_pages": [],
       "characters": 5408
+    },
+    {
+      "source": "GEO/TGN/TGN-f449a58f-TGN-22_1A.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-f449a58f-TGN-22_1A.txt",
+      "sha256": "d05b5cbbc4d952bbe0fa3224d4ae15d6740f0499ae4462b43e825724af7993c7",
+      "status": "ok",
+      "pages": 8,
+      "extraction_mode": "native text; hash-bound OCR cache for scanned pages",
+      "ocr_pages": [],
+      "empty_pages": [],
+      "characters": 25918
     },
     {
       "source": "GEO/TGN/TGN-fd6c9f30-TGN-29_1A.pdf",
