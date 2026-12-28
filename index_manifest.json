@@ -1,6 +1,6 @@
 {
-  "total_pdfs": 367,
-  "indexed": 367,
+  "total_pdfs": 368,
+  "indexed": 368,
   "failed": 0,
   "needs_review": 38,
   "documents": [
@@ -2588,6 +2588,17 @@
       "ocr_pages": [],
       "empty_pages": [],
       "characters": 19889
+    },
+    {
+      "source": "GEO/TGN/TGN-394dbe02-MASTLIST_261224.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-394dbe02-MASTLIST_261224.txt",
+      "sha256": "bb689fa5dd8ec295be20b93a2205decd0a3d04b6860d7fc99964ae4edfd24433",
+      "status": "ok",
+      "pages": 6,
+      "extraction_mode": "native text; hash-bound OCR cache for scanned pages",
+      "ocr_pages": [],
+      "empty_pages": [],
+      "characters": 21436
     },
     {
       "source": "GEO/TGN/TGN-3b56d678-TGN39.pdf",
