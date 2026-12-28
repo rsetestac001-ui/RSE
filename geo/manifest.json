@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T01:35:18.285090+00:00",
+  "checked_at": "2026-12-28T02:25:22.492022+00:00",
   "families": {
     "GEOGUIDES": {
       "catalogue_url": "https://www.cedd.gov.hk/eng/publications/geo/geoguides/index.html",
@@ -2436,7 +2436,7 @@
       "catalogue_rows": [
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-          "text": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
+          "text": "- Master List of Current GEO Technical Guidance Notes (58KB) 12/2026"
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
@@ -2452,7 +2452,7 @@
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-          "text": "4 Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks (60KB) 7/2004"
+          "text": "4 Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks (Subsumed in Geoguide 2 and hereby cancelled) -"
         },
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
@@ -2670,20 +2670,20 @@
       "documents": [
         {
           "family": "TGN",
-          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261124.pdf",
-          "source_pdf": "documents/GEO/TGN/TGN-be3daa13-MASTLIST_261124.pdf",
-          "text_file": "indexed_text/GEO/TGN/TGN-be3daa13-MASTLIST_261124.txt",
+          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261224.pdf",
+          "source_pdf": "documents/GEO/TGN/TGN-394dbe02-MASTLIST_261224.pdf",
+          "text_file": "indexed_text/GEO/TGN/TGN-394dbe02-MASTLIST_261224.txt",
           "references": [
             {
               "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
               "label": "Master List of Current GEO Technical Guidance Notes",
-              "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
+              "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 12/2026"
             }
           ],
           "pages": 6,
           "empty_pages": [],
-          "sha256": "fc5dcfe257241ae2e8a2d636658bdc982ea9293516a25e3662c727e8a3e5af0f",
-          "bytes": 58818
+          "sha256": "bb689fa5dd8ec295be20b93a2205decd0a3d04b6860d7fc99964ae4edfd24433",
+          "bytes": 58887
         },
         {
           "family": "TGN",
@@ -2701,23 +2701,6 @@
           "empty_pages": [],
           "sha256": "8742ebddf2419ab998f4a59d80bc96a9831da8bbf55b1c0f2b313f2b11f2e8f0",
           "bytes": 154029
-        },
-        {
-          "family": "TGN",
-          "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN4.pdf",
-          "source_pdf": "documents/GEO/TGN/TGN-59063995-TGN4.pdf",
-          "text_file": "indexed_text/GEO/TGN/TGN-59063995-TGN4.txt",
-          "references": [
-            {
-              "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-              "label": "Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks",
-              "context": "4 Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks (60KB) 7/2004"
-            }
-          ],
-          "pages": 8,
-          "empty_pages": [],
-          "sha256": "b67eba55f5430ef35f2b1e0c5db80c99ddda3f628829485dbdf2f1818cd8a372",
-          "bytes": 81745
         },
         {
           "family": "TGN",
@@ -5503,20 +5486,20 @@
     },
     {
       "family": "TGN",
-      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261124.pdf",
-      "source_pdf": "documents/GEO/TGN/TGN-be3daa13-MASTLIST_261124.pdf",
-      "text_file": "indexed_text/GEO/TGN/TGN-be3daa13-MASTLIST_261124.txt",
+      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/MASTLIST_261224.pdf",
+      "source_pdf": "documents/GEO/TGN/TGN-394dbe02-MASTLIST_261224.pdf",
+      "text_file": "indexed_text/GEO/TGN/TGN-394dbe02-MASTLIST_261224.txt",
       "references": [
         {
           "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
           "label": "Master List of Current GEO Technical Guidance Notes",
-          "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 11/2026"
+          "context": "- Master List of Current GEO Technical Guidance Notes (58KB) 12/2026"
         }
       ],
       "pages": 6,
       "empty_pages": [],
-      "sha256": "fc5dcfe257241ae2e8a2d636658bdc982ea9293516a25e3662c727e8a3e5af0f",
-      "bytes": 58818
+      "sha256": "bb689fa5dd8ec295be20b93a2205decd0a3d04b6860d7fc99964ae4edfd24433",
+      "bytes": 58887
     },
     {
       "family": "TGN",
@@ -5534,23 +5517,6 @@
       "empty_pages": [],
       "sha256": "8742ebddf2419ab998f4a59d80bc96a9831da8bbf55b1c0f2b313f2b11f2e8f0",
       "bytes": 154029
-    },
-    {
-      "family": "TGN",
-      "url": "https://www.cedd.gov.hk/filemanager/eng/content_427/TGN4.pdf",
-      "source_pdf": "documents/GEO/TGN/TGN-59063995-TGN4.pdf",
-      "text_file": "indexed_text/GEO/TGN/TGN-59063995-TGN4.txt",
-      "references": [
-        {
-          "page": "https://www.cedd.gov.hk/eng/publications/geo/geo-technical-guidance-notes/index.html",
-          "label": "Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks",
-          "context": "4 Guidelines on Recognition of Geological Features Hosting, and Associated with, Silt- and Clay-rich Layers Affecting the Stability of Cut Slopes in Volcanic and Granitic Rocks (60KB) 7/2004"
-        }
-      ],
-      "pages": 8,
-      "empty_pages": [],
-      "sha256": "b67eba55f5430ef35f2b1e0c5db80c99ddda3f628829485dbdf2f1818cd8a372",
-      "bytes": 81745
     },
     {
       "family": "TGN",
